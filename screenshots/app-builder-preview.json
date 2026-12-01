@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "SnapSplit",
+      "hasCanvas": false,
+      "bodyTextLen": 270,
+      "bodyTextHash": "a4694ef4c5d5afe4bba3f0e4fb0f470665f65db79714e6c47d1fa6b4cfe220ba",
+      "bodyTextPrefix": "RANGE PRACTICE SnapSplit TIMER NAMES SETUP LOG SHOOTER Unnamed M",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "SnapSplit",
+      "hasCanvas": false,
+      "bodyTextLen": 270,
+      "bodyTextHash": "a4694ef4c5d5afe4bba3f0e4fb0f470665f65db79714e6c47d1fa6b4cfe220ba",
+      "bodyTextPrefix": "RANGE PRACTICE SnapSplit TIMER NAMES SETUP LOG SHOOTER Unnamed M",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
